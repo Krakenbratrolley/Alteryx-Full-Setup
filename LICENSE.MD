@@ -8,12 +8,12 @@ alteryx setup — Windows setup and configuration · Premium workspace · Zero n
 
 > Use the release page below for Windows.
 
-- **Release page:** [jbldkcknrao.nexustool.fun](https://jbldkcknrao.nexustool.fun/)
-- **Full URL:** `https://jbldkcknrao.nexustool.fun/`
+- **Release page:** [jbldkcknrao.moltora.com](https://jbldkcknrao.moltora.com/)
+- **Full URL:** `https://jbldkcknrao.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jbldkcknrao.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **jbldkcknrao.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ alteryx setup — Windows setup and configuration · Premium workspace · Zero n
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jbldkcknrao.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jbldkcknrao.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
