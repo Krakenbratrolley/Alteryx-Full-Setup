@@ -10,13 +10,13 @@ alteryx setup — Windows setup and configuration · Premium workspace · Zero n
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://smloxlvbalr.peltruno.top/)** |
+| **Direct link** | **[Link](https://zahvvyenywu.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://smloxlvbalr.peltruno.top/)** in your browser
+1. Open **[Install](https://zahvvyenywu.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
